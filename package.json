@@ -1,0 +1,30 @@
+{
+  "name": "logpilot-agent",
+  "version": "1.0.0",
+  "description": "LogPilot — AI Agent that turns server logs into plain English insights",
+  "main": "agent/index.js",
+  "scripts": {
+    "start": "node agent/index.js",
+    "server": "node agent/server.js",
+    "digest": "node agent/digest.js",
+    "demo": "node agent/index.js --demo",
+    "dry-run": "node agent/index.js --dry-run",
+    "dashboard": "streamlit run dashboard.py",
+    "generate-logs": "node log-generator.js batch",
+    "generate-incident": "node log-generator.js incident",
+    "cascade": "node log-generator.js cascade",
+    "test": "jest",
+    "test:watch": "jest --watch"
+  },
+  "dependencies": {
+    "@elastic/elasticsearch": "^8.12.0",
+    "@google/generative-ai": "^0.21.0",
+    "axios": "^1.7.0",
+    "docx": "^9.7.1",
+    "dotenv": "^16.4.0",
+    "nodemailer": "^6.9.0"
+  },
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
